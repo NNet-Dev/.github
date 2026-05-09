@@ -23,8 +23,6 @@ Self-hosted infrastructure. Agent frameworks. Shared foundations. We prefer cont
 |---------|--------|-------------|
 | Foundation | ✅ Stable | Engineering conventions, design philosophy, and structural rules for consuming projects. |
 | Memory DB | 🚧 Active | Tag-centric associative memory system for AI agents. Rust + SQLite, API-driven. |
-| Agent Factory | 🚧 Active | Meta-agent system for generating domain-expert agents from simple role descriptions. |
-| Benchmark | 🔧 Active | Evaluation framework for agent output quality. |
 | Contract Registry | 🚧 Active | Inter-agent contract storage and validation. |
 
 *Think tank / meta-agent pattern library — in design.*
